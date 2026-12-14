@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><circle class="s2 f-gruen" cx="10" cy="32" r="5"/><circle class="d" cx="9.0" cy="31.0" r="0.9"/><path class="s2" fill="none" d="M16 32 Q20.0 32.0 24 32"/><path class="s2" fill="none" d="M15.9 35.9 L24 32 L15.9 28.1"/><g transform="translate(40 32) rotate(0) scale(0.45 0.45)"><path class="s f-gelb" d="M-26 0 C -14 -16, 14 -16, 24 0 C 14 16, -14 16, -26 0 Z"/><path class="s f-gelb" d="M24 0 L 40 -12 L 37 0 L 40 12 Z"/><circle class="d" cx="-15" cy="-3" r="2.4"/><path class="s2" fill="none" d="M-5 -10 q 6 10 0 20"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 8 · Leben in Gewässern · Arbeitsblatt</span>
+  <span class="db-h">Fressen und gefressen werden</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Produzenten stellen Nahrung her, Konsumenten fressen andere Lebewesen, Destruenten zersetzen totes Material. Nahrungsketten sind zu Nahrungsnetzen verknüpft. Von einer Trophieebene zur nächsten gehen etwa 90 Prozent der Energie verloren.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Produzenten</li><li>Konsumenten</li><li>Destruenten</li><li>Nahrungskette</li><li>Nahrungsnetz</li><li>Trophieebenen</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><circle class="s2 f-gruen" cx="10" cy="32" r="5"/><circle class="d" cx="9.0" cy="31.0" r="0.9"/><path class="s2" fill="none" d="M16 32 Q20.0 32.0 24 32"/><path class="s2" fill="none" d="M15.9 35.9 L24 32 L15.9 28.1"/><g transform="translate(40 32) rotate(0) scale(0.45 0.45)"><path class="s f-gelb" d="M-26 0 C -14 -16, 14 -16, 24 0 C 14 16, -14 16, -26 0 Z"/><path class="s f-gelb" d="M24 0 L 40 -12 L 37 0 L 40 12 Z"/><circle class="d" cx="-15" cy="-3" r="2.4"/><path class="s2" fill="none" d="M-5 -10 q 6 10 0 20"/></g></svg><h1>Aufgaben: Fressen und gefressen werden</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/03-nahrungsbeziehungen.html">Fressen und gefressen werden</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Wahlpflichtkurs Biologie, Klasse 8. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

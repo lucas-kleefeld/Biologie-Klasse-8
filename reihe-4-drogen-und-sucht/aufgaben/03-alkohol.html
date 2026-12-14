@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 36) scale(0.9)"><path class="s f-gelb" d="M-14 -30 L -11 20 H 11 L 14 -30 Z"/><path class="s f-weiss" d="M-15 -30 q 4 -8 10 -4 q 5 -6 10 0 q 6 -4 10 4 z"/><path class="s2" fill="none" d="M14 -20 q 10 0 10 12 q 0 12 -10 12"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 8 · Drogen und Sucht · Arbeitsblatt</span>
+  <span class="db-h">Alkohol</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Alkohol gelangt über Magen und Dünndarm ins Blut und erreicht alle Organe. Die Leber baut ihn langsam ab, etwa 0,1 bis 0,15 Promille pro Stunde. Schon geringe Mengen verändern Wahrnehmung und Reaktion. Regelmäßiger Konsum schädigt vor allem Leber, Gehirn und Herz und erhöht das Krebsrisiko. Das Jugendschutzgesetz schützt Kinder und Jugendliche.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Ethanol</li><li>Promille</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 36) scale(0.9)"><path class="s f-gelb" d="M-14 -30 L -11 20 H 11 L 14 -30 Z"/><path class="s f-weiss" d="M-15 -30 q 4 -8 10 -4 q 5 -6 10 0 q 6 -4 10 4 z"/><path class="s2" fill="none" d="M14 -20 q 10 0 10 12 q 0 12 -10 12"/></g></svg><h1>Aufgaben: Alkohol</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/03-alkohol.html">Alkohol</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Wahlpflichtkurs Biologie, Klasse 8. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

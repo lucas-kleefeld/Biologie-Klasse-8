@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path class="s f-blau" d="M32 8 L 52 14 C 52 36, 46 50, 32 58 C 18 50, 12 36, 12 14 Z"/><g transform="translate(32 32) rotate(0) scale(0.8)"><path class="s k-blau" stroke-width="4" d="M0 22 V4 M0 4 L-10 -9 M0 4 L10 -9" fill="none"/><path class="s k-blau" stroke-width="3" d="M-15 -6 l5 -6 l4 4 M15 -6 l-5 -6 l-4 4" fill="none"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 8 · Abwehr von Krankheiten · Arbeitsblatt</span>
+  <span class="db-h">Das Immunsystem</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Jeder Antikörper passt nur zu einem ganz bestimmten Antigen, so wie ein Schlüssel nur in ein bestimmtes Schloss passt. Deshalb heißt diese Abwehr spezifisch.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Weißen Blutzellen</li><li>Fresszellen</li><li>Antigene</li><li>T-Helferzellen</li><li>Plasmazellen</li><li>Antikörper</li><li>Killerzellen</li><li>Gedächtniszellen</li><li>Immun</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path class="s f-blau" d="M32 8 L 52 14 C 52 36, 46 50, 32 58 C 18 50, 12 36, 12 14 Z"/><g transform="translate(32 32) rotate(0) scale(0.8)"><path class="s k-blau" stroke-width="4" d="M0 22 V4 M0 4 L-10 -9 M0 4 L10 -9" fill="none"/><path class="s k-blau" stroke-width="3" d="M-15 -6 l5 -6 l4 4 M15 -6 l-5 -6 l-4 4" fill="none"/></g></svg><h1>Aufgaben: Das Immunsystem</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/03-das-immunsystem.html">Das Immunsystem</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Wahlpflichtkurs Biologie, Klasse 8. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

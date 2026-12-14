@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(36 32) scale(0.9)"><path class="s f-blau-weich" d="M-12 -14 C 10 -20, 22 0, 14 16 C 8 24, -10 20, -14 8 Z"/><circle class="s2 f-blau-tief" cx="-10" cy="-10" r="4"/><circle class="d" cx="-11" cy="-11" r="1.6"/><path class="s2" fill="none" d="M-12 -10 C -26 -24, -34 -10, -40 -18 M -12 -10 C -24 -2, -34 -4, -40 2"/><path class="s2 k-rosa" fill="none" d="M-4 -6 C 4 0, 0 8, 6 14"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 8 · Leben in Gewässern · Arbeitsblatt</span>
+  <span class="db-h">Kleinstlebewesen im Wasser</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Plankton besteht aus Lebewesen, die im Wasser schweben: Phytoplankton betreibt Fotosynthese, Zooplankton frisst es. Einzeller wie das Pantoffeltierchen bestehen aus einer einzigen Zelle mit Zellkern, die alle Lebensaufgaben erfüllt.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Plankton</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(36 32) scale(0.9)"><path class="s f-blau-weich" d="M-12 -14 C 10 -20, 22 0, 14 16 C 8 24, -10 20, -14 8 Z"/><circle class="s2 f-blau-tief" cx="-10" cy="-10" r="4"/><circle class="d" cx="-11" cy="-11" r="1.6"/><path class="s2" fill="none" d="M-12 -10 C -26 -24, -34 -10, -40 -18 M -12 -10 C -24 -2, -34 -4, -40 2"/><path class="s2 k-rosa" fill="none" d="M-4 -6 C 4 0, 0 8, 6 14"/></g></svg><h1>Aufgaben: Kleinstlebewesen im Wasser</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/05-kleinstlebewesen.html">Kleinstlebewesen im Wasser</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Wahlpflichtkurs Biologie, Klasse 8. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

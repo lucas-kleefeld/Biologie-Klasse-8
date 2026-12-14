@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path class="s k-bernstein" fill="none" stroke-width="3" d="M20 18 A 18 18 0 1 1 14 36"/><path class="s2 k-bernstein" fill="none" d="M16 30 Q15.0 34.0 14 38"/><path class="s2 k-bernstein" fill="none" d="M12.2 29.2 L14 38 L19.8 31.1"/></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 8 · Drogen und Sucht · Arbeitsblatt</span>
+  <span class="db-h">Teufelskreis Sucht und Wege hinaus</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Ursachen für eine Sucht liegen in der Person, im Umfeld und im Suchtmittel selbst. Wer Probleme mit einem Suchtmittel überdeckt, gerät leicht in einen Teufelskreis. Schutzfaktoren wie Selbstvertrauen, gute Freundschaften und Hobbys verringern das Risiko. Hilfe gibt es bei Beratungsstellen, Telefon- und Online-Beratungen.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Ursachendreieck</li><li>Teufelskreis</li><li>Schutzfaktoren</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path class="s k-bernstein" fill="none" stroke-width="3" d="M20 18 A 18 18 0 1 1 14 36"/><path class="s2 k-bernstein" fill="none" d="M16 30 Q15.0 34.0 14 38"/><path class="s2 k-bernstein" fill="none" d="M12.2 29.2 L14 38 L19.8 31.1"/></svg><h1>Aufgaben: Teufelskreis Sucht und Wege hinaus</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/06-teufelskreis-hilfe.html">Teufelskreis Sucht und Wege hinaus</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Wahlpflichtkurs Biologie, Klasse 8. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

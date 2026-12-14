@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect class="s f-sand" x="12" y="8" width="12" height="48" rx="3"/><path class="s2" d="M12 16 h6 M12 24 h8 M12 32 h6 M12 40 h8 M12 48 h6"/><g transform="translate(42 40) scale(0.7)"><path class="s f-gruen" d="M-20 30 C -20 2, -12 -14, 0 -14 C 12 -14, 20 2, 20 30 Z"/><circle class="s f-sand" cx="0" cy="-30" r="13"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 8 · Freundschaft, Liebe, Sexualität · Arbeitsblatt</span>
+  <span class="db-h">Pubertät – Zeit der Veränderung</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Die Pubertät wird durch Hormone gesteuert. Die Hirnanhangdrüse regt die Eierstöcke und Hoden an, Geschlechtshormone zu bilden: Östrogen und Testosteron. Sie lösen die körperlichen Veränderungen aus.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Pubertät</li><li>Hormone</li><li>Hypothalamus</li><li>Hirnanhangdrüse</li><li>Östrogen</li><li>Testosteron</li><li>Primäre Geschlechtsmerkmale</li><li>Sekundäre Geschlechtsmerkmale</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect class="s f-sand" x="12" y="8" width="12" height="48" rx="3"/><path class="s2" d="M12 16 h6 M12 24 h8 M12 32 h6 M12 40 h8 M12 48 h6"/><g transform="translate(42 40) scale(0.7)"><path class="s f-gruen" d="M-20 30 C -20 2, -12 -14, 0 -14 C 12 -14, 20 2, 20 30 Z"/><circle class="s f-sand" cx="0" cy="-30" r="13"/></g></svg><h1>Aufgaben: Pubertät – Zeit der Veränderung</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/01-pubertaet.html">Pubertät – Zeit der Veränderung</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Wahlpflichtkurs Biologie, Klasse 8. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

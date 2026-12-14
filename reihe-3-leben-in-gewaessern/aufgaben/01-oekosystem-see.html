@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path class="f-blau-weich" d="M6 30 H 58 V 54 H 6 Z"/><path class="s2 k-blau" fill="none" d="M6 30 q 10 -3 20 0 t 20 0 q 10 -3 20 0 t 20 0"/><path class="s k-gruen" stroke-width="3" fill="none" d="M14.0 50 C 12.0 33.0, 20.0 22.799999999999997, 18.0 16"/><path class="s2 f-gruen" d="M15.0 34.7 q 16 -10 28 -34 q -18 10 -28 26 z"/><rect class="s f-sand" x="16" y="-10" width="9" height="24" rx="4.5"/><g transform="translate(38 44) rotate(0) scale(0.45 0.45)"><path class="s f-gelb" d="M-26 0 C -14 -16, 14 -16, 24 0 C 14 16, -14 16, -26 0 Z"/><path class="s f-gelb" d="M24 0 L 40 -12 L 37 0 L 40 12 Z"/><circle class="d" cx="-15" cy="-3" r="2.4"/><path class="s2" fill="none" d="M-5 -10 q 6 10 0 20"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 8 · Leben in Gewässern · Arbeitsblatt</span>
+  <span class="db-h">Der See als Ökosystem</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Ein Ökosystem besteht aus Biotop (Lebensraum) und Biozönose (Lebensgemeinschaft). Abiotische Faktoren wie Licht und Temperatur und biotische Faktoren wie Nahrung und Fressfeinde bestimmen, welche Lebewesen wo vorkommen. Die ökologische Nische beschreibt, wie eine Art ihren Lebensraum nutzt.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Ökosystem</li><li>Biotop</li><li>Biozönose</li><li>Ökologische Nische</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path class="f-blau-weich" d="M6 30 H 58 V 54 H 6 Z"/><path class="s2 k-blau" fill="none" d="M6 30 q 10 -3 20 0 t 20 0 q 10 -3 20 0 t 20 0"/><path class="s k-gruen" stroke-width="3" fill="none" d="M14.0 50 C 12.0 33.0, 20.0 22.799999999999997, 18.0 16"/><path class="s2 f-gruen" d="M15.0 34.7 q 16 -10 28 -34 q -18 10 -28 26 z"/><rect class="s f-sand" x="16" y="-10" width="9" height="24" rx="4.5"/><g transform="translate(38 44) rotate(0) scale(0.45 0.45)"><path class="s f-gelb" d="M-26 0 C -14 -16, 14 -16, 24 0 C 14 16, -14 16, -26 0 Z"/><path class="s f-gelb" d="M24 0 L 40 -12 L 37 0 L 40 12 Z"/><circle class="d" cx="-15" cy="-3" r="2.4"/><path class="s2" fill="none" d="M-5 -10 q 6 10 0 20"/></g></svg><h1>Aufgaben: Der See als Ökosystem</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/01-oekosystem-see.html">Der See als Ökosystem</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Wahlpflichtkurs Biologie, Klasse 8. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

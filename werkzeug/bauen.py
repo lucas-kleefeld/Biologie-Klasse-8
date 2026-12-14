@@ -268,3 +268,8 @@ baue_reihe(4, LT4, AUF4, UEB4, MOD4,
            training_text="Wiederhole die wichtigsten Inhalte der Reihe: Fachbegriffe, Herkunft der Drogen und das Erklären in ganzen Sätzen.",
            vorwort=Z4.VORWORT, training_titel="Wiederholen und vertiefen")
 print("fertig")
+
+
+# Arbeitsblätter: Druckfassung auf einer A4-Seite
+import druckblatt
+druckblatt.alle()

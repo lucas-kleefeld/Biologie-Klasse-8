@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(22 26) rotate(-20)"><rect class="s f-blau" x="-13.0" y="-5.5" width="26" height="11" rx="5.5"/><path class="s2 k-rosa" d="M-6.5 1 q 6 -6 10 0 t 10 0" fill="none"/></g><g transform="translate(44 42)"><line class="s" x1="6.5" y1="3.7" x2="10.9" y2="6.3"/><circle class="d" cx="12.2" cy="7.0" r="1.8"/><line class="s" x1="0.0" y1="7.5" x2="0.0" y2="12.6"/><circle class="d" cx="0.0" cy="14.1" r="1.8"/><line class="s" x1="-6.5" y1="3.7" x2="-10.9" y2="6.3"/><circle class="d" cx="-12.2" cy="7.0" r="1.8"/><line class="s" x1="-6.5" y1="-3.8" x2="-10.9" y2="-6.3"/><circle class="d" cx="-12.2" cy="-7.1" r="1.8"/><line class="s" x1="-0.0" y1="-7.5" x2="-0.0" y2="-12.6"/><circle class="d" cx="-0.0" cy="-14.1" r="1.8"/><line class="s" x1="6.5" y1="-3.8" x2="10.9" y2="-6.3"/><circle class="d" cx="12.2" cy="-7.1" r="1.8"/><polygon class="s f-rosa" points="8.4,0.0 4.2,7.3 -4.2,7.3 -8.4,0.0 -4.2,-7.3 4.2,-7.3"/><path class="s2 k-rosa" d="M-3.0 -1.8 q2.4 -3.0 3.6 0 t2.4 3.0" fill="none"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 8 · Abwehr von Krankheiten · Arbeitsblatt</span>
+  <span class="db-h">Krankheiten durch Bakterien und Viren</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Gegen Krankheiten durch Bakterien helfen <strong>Antibiotika</strong>. Gegen Viren wirken sie nicht. Bei Viren behandelt man meist nur die Beschwerden, bei einigen gibt es virenhemmende Medikamente. Gegen viele Krankheiten beider Gruppen schützen <strong>Impfungen</strong>.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Meldepflichtig</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(22 26) rotate(-20)"><rect class="s f-blau" x="-13.0" y="-5.5" width="26" height="11" rx="5.5"/><path class="s2 k-rosa" d="M-6.5 1 q 6 -6 10 0 t 10 0" fill="none"/></g><g transform="translate(44 42)"><line class="s" x1="6.5" y1="3.7" x2="10.9" y2="6.3"/><circle class="d" cx="12.2" cy="7.0" r="1.8"/><line class="s" x1="0.0" y1="7.5" x2="0.0" y2="12.6"/><circle class="d" cx="0.0" cy="14.1" r="1.8"/><line class="s" x1="-6.5" y1="3.7" x2="-10.9" y2="6.3"/><circle class="d" cx="-12.2" cy="7.0" r="1.8"/><line class="s" x1="-6.5" y1="-3.8" x2="-10.9" y2="-6.3"/><circle class="d" cx="-12.2" cy="-7.1" r="1.8"/><line class="s" x1="-0.0" y1="-7.5" x2="-0.0" y2="-12.6"/><circle class="d" cx="-0.0" cy="-14.1" r="1.8"/><line class="s" x1="6.5" y1="-3.8" x2="10.9" y2="-6.3"/><circle class="d" cx="12.2" cy="-7.1" r="1.8"/><polygon class="s f-rosa" points="8.4,0.0 4.2,7.3 -4.2,7.3 -8.4,0.0 -4.2,-7.3 4.2,-7.3"/><path class="s2 k-rosa" d="M-3.0 -1.8 q2.4 -3.0 3.6 0 t2.4 3.0" fill="none"/></g></svg><h1>Aufgaben: Krankheiten durch Bakterien und Viren</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/07-krankheiten-steckbriefe.html">Krankheiten durch Bakterien und Viren</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Wahlpflichtkurs Biologie, Klasse 8. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

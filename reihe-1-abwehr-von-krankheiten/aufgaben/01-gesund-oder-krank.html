@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 34) rotate(-20)"><rect class="s f-weiss" x="-6" y="-26" width="12" height="40" rx="6"/><circle class="s f-weiss" cx="0" cy="16" r="10"/><rect class="f-rosa-tief" x="-2.5" y="-8" width="5" height="22"/><circle class="f-rosa-tief" cx="0" cy="16" r="6"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 8 · Abwehr von Krankheiten · Arbeitsblatt</span>
+  <span class="db-h">Gesund oder krank?</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Eine Infektion liegt vor, wenn Krankheitserreger in den Körper eindringen und sich dort vermehren. Die Zeit zwischen Ansteckung und Krankheitsausbruch heißt Inkubationszeit. Die Erholungsphase nach der Krankheit heißt Rekonvaleszenz.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Weltgesundheitsorganisation (WHO)</li><li>Krankheitserreger</li><li>Infektion</li><li>Symptome</li><li>Fieber</li><li>Rekonvaleszenz</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 34) rotate(-20)"><rect class="s f-weiss" x="-6" y="-26" width="12" height="40" rx="6"/><circle class="s f-weiss" cx="0" cy="16" r="10"/><rect class="f-rosa-tief" x="-2.5" y="-8" width="5" height="22"/><circle class="f-rosa-tief" cx="0" cy="16" r="6"/></g></svg><h1>Aufgaben: Gesund oder krank?</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/01-gesund-oder-krank.html">Gesund oder krank?</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Wahlpflichtkurs Biologie, Klasse 8. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

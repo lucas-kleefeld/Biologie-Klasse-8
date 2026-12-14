@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><circle class="s f-rosa" cx="24" cy="36" r="11"/><path class="s2" d="M17.4 36 H 30.6"/><circle class="s f-blau" cx="42" cy="26" r="9"/><path class="s2" d="M36.6 26 H 47.4"/></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 8 · Drogen und Sucht · Arbeitsblatt</span>
+  <span class="db-h">Cannabis und illegale Drogen</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Illegale Drogen stammen aus Pflanzen wie Hanf, Kokastrauch und Schlafmohn oder werden im Labor hergestellt. Sie greifen stark in die Signalübertragung im Gehirn ein und können schnell abhängig machen. Cannabis ist für Erwachsene in engen Grenzen erlaubt, für Jugendliche aber verboten und für das sich entwickelnde Gehirn besonders schädlich. Bei illegalen Drogen weiß man nie genau, was man nimmt.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>THC</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><circle class="s f-rosa" cx="24" cy="36" r="11"/><path class="s2" d="M17.4 36 H 30.6"/><circle class="s f-blau" cx="42" cy="26" r="9"/><path class="s2" d="M36.6 26 H 47.4"/></svg><h1>Aufgaben: Cannabis und illegale Drogen</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/05-illegale-drogen.html">Cannabis und illegale Drogen</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Wahlpflichtkurs Biologie, Klasse 8. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(26 26) rotate(-20)"><rect class="s f-blau" x="-15.0" y="-6.0" width="30" height="12" rx="6.0"/><path class="s2 k-rosa" d="M-7.5 1 q 6 -6 10 0 t 10 0" fill="none"/></g><g transform="translate(42 44)"><line class="s" x1="6.0" y1="3.4" x2="10.0" y2="5.8"/><circle class="d" cx="11.2" cy="6.5" r="1.7"/><line class="s" x1="0.0" y1="6.9" x2="0.0" y2="11.6"/><circle class="d" cx="0.0" cy="12.9" r="1.7"/><line class="s" x1="-6.0" y1="3.4" x2="-10.0" y2="5.8"/><circle class="d" cx="-11.2" cy="6.5" r="1.7"/><line class="s" x1="-6.0" y1="-3.4" x2="-10.0" y2="-5.8"/><circle class="d" cx="-11.2" cy="-6.5" r="1.7"/><line class="s" x1="-0.0" y1="-6.9" x2="-0.0" y2="-11.6"/><circle class="d" cx="-0.0" cy="-12.9" r="1.7"/><line class="s" x1="6.0" y1="-3.4" x2="10.0" y2="-5.8"/><circle class="d" cx="11.2" cy="-6.5" r="1.7"/><polygon class="s f-rosa" points="7.7,0.0 3.9,6.7 -3.8,6.7 -7.7,0.0 -3.9,-6.7 3.9,-6.7"/><path class="s2 k-rosa" d="M-2.8 -1.7 q2.2 -2.8 3.3 0 t2.2 2.8" fill="none"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 8 · Abwehr von Krankheiten · Arbeitsblatt</span>
+  <span class="db-h">Bakterien und Viren</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Bakterien sind Einzeller ohne Zellkern, die sich durch Zweiteilung selbst vermehren. Viren sind keine Zellen: Sie bestehen aus Erbgut in einer Eiweißhülle und können sich nur in Wirtszellen vermehren.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Plasmide</li><li>Prokaryoten</li><li>Eukaryoten</li><li>Sporen</li><li>Zersetzer</li><li>Antibiotika</li><li>Wirtszelle</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(26 26) rotate(-20)"><rect class="s f-blau" x="-15.0" y="-6.0" width="30" height="12" rx="6.0"/><path class="s2 k-rosa" d="M-7.5 1 q 6 -6 10 0 t 10 0" fill="none"/></g><g transform="translate(42 44)"><line class="s" x1="6.0" y1="3.4" x2="10.0" y2="5.8"/><circle class="d" cx="11.2" cy="6.5" r="1.7"/><line class="s" x1="0.0" y1="6.9" x2="0.0" y2="11.6"/><circle class="d" cx="0.0" cy="12.9" r="1.7"/><line class="s" x1="-6.0" y1="3.4" x2="-10.0" y2="5.8"/><circle class="d" cx="-11.2" cy="6.5" r="1.7"/><line class="s" x1="-6.0" y1="-3.4" x2="-10.0" y2="-5.8"/><circle class="d" cx="-11.2" cy="-6.5" r="1.7"/><line class="s" x1="-0.0" y1="-6.9" x2="-0.0" y2="-11.6"/><circle class="d" cx="-0.0" cy="-12.9" r="1.7"/><line class="s" x1="6.0" y1="-3.4" x2="10.0" y2="-5.8"/><circle class="d" cx="11.2" cy="-6.5" r="1.7"/><polygon class="s f-rosa" points="7.7,0.0 3.9,6.7 -3.8,6.7 -7.7,0.0 -3.9,-6.7 3.9,-6.7"/><path class="s2 k-rosa" d="M-2.8 -1.7 q2.2 -2.8 3.3 0 t2.2 2.8" fill="none"/></g></svg><h1>Aufgaben: Bakterien und Viren</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/02-bakterien-und-viren.html">Bakterien und Viren</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Wahlpflichtkurs Biologie, Klasse 8. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

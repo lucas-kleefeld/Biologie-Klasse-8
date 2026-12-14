@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path class="s k-gruen" stroke-width="2.5" fill="none" d="M32 58 C 26 38.8, 40 24.400000000000006, 32 10"/><path class="s2 k-gruen" fill="none" d="M32 52.0 q -10 -4 -14 -10 M 32 52.0 q 10 -4 14 -10"/><path class="s2 k-gruen" fill="none" d="M32 46.0 q -10 -4 -14 -10 M 32 46.0 q 10 -4 14 -10"/><path class="s2 k-gruen" fill="none" d="M32 40.0 q -10 -4 -14 -10 M 32 40.0 q 10 -4 14 -10"/><path class="s2 k-gruen" fill="none" d="M32 34.0 q -10 -4 -14 -10 M 32 34.0 q 10 -4 14 -10"/><path class="s2 k-gruen" fill="none" d="M32 28.0 q -10 -4 -14 -10 M 32 28.0 q 10 -4 14 -10"/><path class="s2 k-gruen" fill="none" d="M32 22.0 q -10 -4 -14 -10 M 32 22.0 q 10 -4 14 -10"/><path class="s2 k-gruen" fill="none" d="M32 16.0 q -10 -4 -14 -10 M 32 16.0 q 10 -4 14 -10"/><circle class="s2 f-weiss" cx="40" cy="14" r="4"/><circle class="s2 f-weiss" cx="44" cy="6" r="3"/></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 8 · Leben in Gewässern · Arbeitsblatt</span>
+  <span class="db-h">Wasserpflanzen und Fotosynthese</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Bei der Fotosynthese stellen Pflanzen mithilfe von Lichtenergie und Chlorophyll aus Kohlenstoffdioxid und Wasser Traubenzucker und Sauerstoff her. Lichtenergie wird dabei in chemische Energie umgewandelt. Bei der Zellatmung wird diese Energie wieder freigesetzt. Wasserpflanzen sind durch Luftkanäle, dünne Blätter oder Spaltöffnungen auf der Blattoberseite an das Leben im Wasser angepasst.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Chloroplasten</li><li>Chlorophyll</li><li>Fotosynthese</li><li>Zellatmung</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path class="s k-gruen" stroke-width="2.5" fill="none" d="M32 58 C 26 38.8, 40 24.400000000000006, 32 10"/><path class="s2 k-gruen" fill="none" d="M32 52.0 q -10 -4 -14 -10 M 32 52.0 q 10 -4 14 -10"/><path class="s2 k-gruen" fill="none" d="M32 46.0 q -10 -4 -14 -10 M 32 46.0 q 10 -4 14 -10"/><path class="s2 k-gruen" fill="none" d="M32 40.0 q -10 -4 -14 -10 M 32 40.0 q 10 -4 14 -10"/><path class="s2 k-gruen" fill="none" d="M32 34.0 q -10 -4 -14 -10 M 32 34.0 q 10 -4 14 -10"/><path class="s2 k-gruen" fill="none" d="M32 28.0 q -10 -4 -14 -10 M 32 28.0 q 10 -4 14 -10"/><path class="s2 k-gruen" fill="none" d="M32 22.0 q -10 -4 -14 -10 M 32 22.0 q 10 -4 14 -10"/><path class="s2 k-gruen" fill="none" d="M32 16.0 q -10 -4 -14 -10 M 32 16.0 q 10 -4 14 -10"/><circle class="s2 f-weiss" cx="40" cy="14" r="4"/><circle class="s2 f-weiss" cx="44" cy="6" r="3"/></svg><h1>Aufgaben: Wasserpflanzen und Fotosynthese</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/02-wasserpflanzen-fotosynthese.html">Wasserpflanzen und Fotosynthese</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Wahlpflichtkurs Biologie, Klasse 8. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>
